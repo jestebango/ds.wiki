@@ -2,7 +2,7 @@ Los dataset de partida son los siguientes:
 
 * [_cneos_fireball_data.csv_](https://github.com/jestebango/ds/blob/master/datos/cneos_fireball_data.csv): datos de meteoros (bolas de fuego/bólidos)
 * [_cneos_sentry_removed_objects.csv_](https://github.com/jestebango/ds/blob/master/datos/cneos_sentry_removed_objects.csv) :datos de asteroides eliminados desde el inicio de la misión
-* [_cneos_sentry_summary_data.csv_] (https://github.com/jestebango/ds/blob/master/datos/cneos_sentry_summary_data.csv) (asteroides PHA: con peligro de impacto potencial)
+* [_cneos_sentry_summary_data.csv_](https://github.com/jestebango/ds/blob/master/datos/cneos_sentry_summary_data.csv) (asteroides PHA: con peligro de impacto potencial)
 
 Los dataset validados son:
 
