@@ -1,0 +1,1 @@
+Se han analizado datos de asteroides detectados por el sistema Sentry de la NASA. También se han usado datos de meteoros, en los que se han estimado distintas variables.
