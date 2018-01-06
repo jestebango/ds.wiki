@@ -1,1 +1,1 @@
-Welcome to the ds wiki!
+https://github.com/jestebango/ds/wiki/Autor
