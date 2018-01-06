@@ -15,6 +15,6 @@ Los scripts generados durante la práctica se han desglosado en 3 ficheros a los
 
 * _EDA.R_: exploración inicial para formular los objetivos y el alcance
 * _transform.R_: Limpieza y validación de los datos. Creación de subconjuntos para observar la influencia de outliers, NAs
-* _analysis.R_: Análisis de los datos y gráficas de resultados.
+* [_analysis.R_](https://github.com/jestebango/ds/blob/master/scripts/analysis.R): Análisis de los datos y gráficas de resultados.
 
 
