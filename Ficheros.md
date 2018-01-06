@@ -6,8 +6,8 @@ Los dataset de partida son los siguientes:
 
 Los dataset validados son:
 
-* _asteroidesRFA.csv_: con información de asteroides
-* _meteorosRFA.csv_: con información de meteoros (distintas variables)
+* [_asteroidesRFA.csv_](https://github.com/jestebango/ds/blob/master/datos/asteroidesRFA.csv): con información de asteroides
+* [_meteorosRFA.csv_](https://github.com/jestebango/ds/blob/master/datos/meteorosRFA.csv): con información de meteoros (distintas variables)
 
 Para la realización de la práctica se han generado otros datasets relacionados, que pueden generarse con los scripts (no incluidos). Estos son subconjuntos de los originales (sin outliers, sin NAs, etc).
 
