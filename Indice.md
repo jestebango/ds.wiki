@@ -1,1 +1,0 @@
-https://github.com/jestebango/ds/wiki/Autor
