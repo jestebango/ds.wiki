@@ -1,1 +1,0 @@
-* José Luis Esteban González (username: **jestebango**)
