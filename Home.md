@@ -1,1 +1,1 @@
-https://github.com/jestebango/ds/wiki/Autor
+[Autor](https://github.com/jestebango/ds/wiki/Autor)
