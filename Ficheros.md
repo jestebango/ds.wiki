@@ -14,7 +14,7 @@ Para la realización de la práctica se han generado otros datasets relacionados
 Los scripts generados durante la práctica se han desglosado en 3 ficheros a los que se han añadido las librerías requeridas:
 
 * _EDA.R_: exploración inicial para formular los objetivos y el alcance
-* _transform.R_: Limpieza y validación de los datos. Creación de subconjuntos para observar la influencia de outliers, NAs
+* [_transform.R_](https://github.com/jestebango/ds/blob/master/scripts/transform.R): Limpieza y validación de los datos. Creación de subconjuntos para observar la influencia de outliers, NAs
 * [_analysis.R_](https://github.com/jestebango/ds/blob/master/scripts/analysis.R): Análisis de los datos y gráficas de resultados.
 
 
